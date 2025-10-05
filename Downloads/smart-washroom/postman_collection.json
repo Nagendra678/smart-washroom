@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "Smart Washroom Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Washroom",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Floor1-Male\",\n  \"location\": \"Building A\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/washrooms",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "washrooms"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Post Reading",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"washroomId\": 1,\n  \"occupied\": true,\n  \"humidity\": 65.5,\n  \"odorLevel\": 6.2,\n  \"temperature\": 27.0\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/readings",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "readings"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Readings",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/readings/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "readings",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Alerts",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/alerts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "alerts"
+          ]
+        }
+      }
+    }
+  ]
+}
